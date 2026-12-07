@@ -13,6 +13,7 @@ loon&qx
 | TMDB | magicrule.pages.dev |
 | TestFlight | magicrule.pages.dev |
 | Vercel | magicrule.pages.dev |
+| AIGC | Rabbit-Spec（仅 Loon，另补 3 条手动规则） |
 
 ## 订阅地址
 
@@ -36,6 +37,7 @@ https://raw.githubusercontent.com/puyoopuyoo/Rules/main/Loon/IMDB.list, policy=P
 https://raw.githubusercontent.com/puyoopuyoo/Rules/main/Loon/TMDB.list, policy=Proxy, tag=TMDB, enabled=true
 https://raw.githubusercontent.com/puyoopuyoo/Rules/main/Loon/TestFlight.list, policy=Proxy, tag=TestFlight, enabled=true
 https://raw.githubusercontent.com/puyoopuyoo/Rules/main/Loon/Vercel.list, policy=Proxy, tag=Vercel, enabled=true
+https://raw.githubusercontent.com/puyoopuyoo/Rules/main/Loon/AIGC.list, policy=Proxy, tag=AIGC, enabled=true
 ```
 
 策略组名字（上面例子里的 `Proxy`）按自己的配置改。
