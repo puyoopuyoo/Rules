@@ -1,8 +1,6 @@
 DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,apple.comscoreresearch.com
-DOMAIN,cdn.apple-cloudkit.com
-DOMAIN,cvws.icloud-content.com
 DOMAIN,developer.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
@@ -37,11 +35,10 @@ USER-AGENT,AppleTV*
 USER-AGENT,com.apple.news*
 USER-AGENT,com.apple.tv*
 DOMAIN,audio-ssl.itunes.apple.com
-DOMAIN-SUFFIX,ocsp.apple.com
 DOMAIN-SUFFIX,blobstore.apple.com
-USER-AGENT,com.apple.trustd*
 DOMAIN,api.apps.apple.com
 DOMAIN,apps.apple.com
 DOMAIN,bag.itunes.apple.com
 DOMAIN,buy.itunes.apple.com
 DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN,api-edge.apps.apple.com
