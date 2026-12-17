@@ -1,0 +1,114 @@
+# ============================================================
+# NAME: Muse (Meta AI / Muse 独立补集)
+# FORMAT: Loon / Surge / Quantumult X 通用 (classical)
+# POLICY: Muse
+# UPDATED: 2026-12-17
+# ============================================================
+# 用途：
+#   配合 geosite `category-ai-!cn` 使用，补齐该列表缺失的
+#   Muse 主站、云端 VM、产物分发与「Meta 登录鉴权链」。
+#   category-ai-!cn 刻意不收 meta.com / facebook.com（避免连坐），
+#   导致 Muse 登录会走直连而失败，本文件即为此补集。
+#
+# 放置位置（重要）：
+#   必须置于其他 AI 规则集 **之前**（Loon/ Surge 先匹配先生效）。
+#   推荐顺序：  Muse.list  →  category-ai-!cn  →  其他 AI 集
+#
+# 不建议与 `puyoopuyoo/Rules/Loon/AIGC.list` 同用：
+#   该列表自带 `DOMAIN-SUFFIX,meta.com` 与 `DOMAIN-SUFFIX,stripe.com`，
+#   会连坐 Meta 全域与全网 Stripe 支付，本补集无法覆盖其连坐范围。
+# ============================================================
+
+
+# ------------------------------------------------------------
+# 一、Muse 主站与子域
+#     api.muse.ai / platform.muse.ai / gadgets.muse.ai
+# ------------------------------------------------------------
+DOMAIN-SUFFIX,muse.ai
+
+
+# ------------------------------------------------------------
+# 二、云端 VM 与生成产物分发
+#     hatch.metaaivm.com 网关 + 每台 VM 的 *.metaaivm.com 主机名
+# ------------------------------------------------------------
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+
+
+# ------------------------------------------------------------
+# 三、后端 API
+#     hatch-api.meta.ai / agent.meta.ai / api.meta.ai / hatch.meta.ai
+# ------------------------------------------------------------
+DOMAIN-SUFFIX,meta.ai
+
+
+# ------------------------------------------------------------
+# 四、旧生产域与扩展声明站点
+#     Chrome 扩展声明域 + 社区规则集收录的节点域
+# ------------------------------------------------------------
+DOMAIN-SUFFIX,museai.com
+DOMAIN,hatch.ecto1.ai
+DOMAIN,hatch.club
+DOMAIN,node.hatch.one
+
+
+# ------------------------------------------------------------
+# 五、OHTTP 配置与中继（Fastly 边缘）
+#     注意：这里用精确域名，不收 fastly-edge.com 整域，
+#     以免把 Apple Private Relay 等无关流量一起带走。
+# ------------------------------------------------------------
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+
+
+# ------------------------------------------------------------
+# 六、VM 边缘入口与语音听写 WebSocket
+# ------------------------------------------------------------
+DOMAIN,shortwave.facebook.com
+DOMAIN,edge-metaclaw.c10r.facebook.com
+DOMAIN,edge-metaclaw-http.c10r.facebook.com
+DOMAIN,ep7.facebook.com
+
+
+# ------------------------------------------------------------
+# 七、Meta 登录鉴权域（关键）
+#     登录 / 重登 / 年龄验证时必须与核心域走同一出口，
+#     否则会因出口 IP 跳变触发风控或反复跳地区。
+#     全部使用 DOMAIN 精确匹配，不影响 facebook.com 主站其他流量。
+# ------------------------------------------------------------
+DOMAIN,auth.meta.com
+DOMAIN,accounts.meta.com
+DOMAIN,accountscenter.meta.com
+DOMAIN,gateway.accountscenter.meta.com
+DOMAIN,meta.graph.meta.com
+DOMAIN,ar.graph.meta.com
+DOMAIN,graph.facebook.com
+DOMAIN,b-graph.facebook.com
+DOMAIN,connect.facebook.net
+
+
+# ============================================================
+# 八、可选区（默认注释，按需逐条开启）
+# ============================================================
+# 下面这些会让对应 Meta 产品与 Muse 走同一节点（连坐）。
+# 好处：登录态与静态资源出口完全一致。
+# 代价：Facebook / Instagram / Quest 等也被绑到同一节点。
+# 图片加载异常或登录反复跳地区时再考虑开启。
+# ============================================================
+
+# DOMAIN,www.facebook.com
+# DOMAIN-SUFFIX,facebook.com
+# DOMAIN-SUFFIX,fbcdn.net
+# DOMAIN,fbcdn-a.akamaihd.net
+# DOMAIN-SUFFIX,meta.com
+# DOMAIN-SUFFIX,atmeta.com
+# DOMAIN-SUFFIX,llama.com
+# DOMAIN-SUFFIX,llamameta.net
+# DOMAIN-SUFFIX,instagram.com
+# DOMAIN-SUFFIX,ecto1.ai
+
+# ------------------------------------------------------------
+# 网页订阅付款：会连坐全网 Stripe 支付，日常不建议开。
+# 仅在付款环节地区不一致时临时开启，或临时切全局代理。
+# ------------------------------------------------------------
+# DOMAIN-SUFFIX,stripe.com
