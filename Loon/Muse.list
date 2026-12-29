@@ -2,7 +2,7 @@
 # NAME: Muse (Meta AI / Muse 独立补集)
 # FORMAT: Loon / Surge / Quantumult X 通用 (classical)
 # POLICY: Muse
-# UPDATED: 2026-12-17
+# UPDATED: 2026-12-29
 # ============================================================
 # 用途：
 #   配合 geosite `category-ai-!cn` 使用，补齐该列表缺失的
@@ -87,8 +87,32 @@ DOMAIN,b-graph.facebook.com
 DOMAIN,connect.facebook.net
 
 
+# ------------------------------------------------------------
+# 八、2026-12-29 补集（源自 S2km1337/loon-config 精选）
+#     主站/中继/语音实时/接口域名；不收 meta.com、facebook.com
+#     整域与 fbcdn/cdninstagram，避免连坐 Facebook/Instagram。
+# ------------------------------------------------------------
+DOMAIN-SUFFIX,skiv.com
+DOMAIN-SUFFIX,hatch.one
+DOMAIN-SUFFIX,willow606.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN,meta-ohttp-relay-dev.fastly-edge.com
+DOMAIN,meta.privacy-gateway.cloudflare.com
+DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,genai-waveform-realtime.facebook.com
+DOMAIN,genai-graph.facebook.com
+DOMAIN,mo-realtime.facebook.com
+DOMAIN,edge-stun.facebook.com
+DOMAIN,graph.fbpigeon.com
+DOMAIN,relay.fbpigeon.com
+DOMAIN,b-api.facebook.com
+DOMAIN,b-www.facebook.com
+DOMAIN,gateway.facebook.com
+
+
 # ============================================================
-# 八、可选区（默认注释，按需逐条开启）
+# 九、可选区（默认注释，按需逐条开启）
 # ============================================================
 # 下面这些会让对应 Meta 产品与 Muse 走同一节点（连坐）。
 # 好处：登录态与静态资源出口完全一致。
