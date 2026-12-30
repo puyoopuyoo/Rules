@@ -38,9 +38,8 @@ DOMAIN,audio-ssl.itunes.apple.com
 DOMAIN-SUFFIX,blobstore.apple.com
 DOMAIN,api.apps.apple.com
 DOMAIN,apps.apple.com
-DOMAIN,bag.itunes.apple.com
 DOMAIN,buy.itunes.apple.com
-DOMAIN-SUFFIX,itunes.apple.com
 DOMAIN,api-edge.apps.apple.com
-DOMAIN-SUFFIX,itunes-apple.com.akadns.net
-DOMAIN-SUFFIX,itunes.v.aaplimg.com
+DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
+DOMAIN,amp-api.apps-lb.itunes-apple.com.akadns.net
+DOMAIN,p3-buy.itunes-apple.com.akadns.net
