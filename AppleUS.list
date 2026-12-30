@@ -42,5 +42,8 @@ DOMAIN,buy.itunes.apple.com
 DOMAIN,api-edge.apps.apple.com
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN,amp-api.apps-lb.itunes-apple.com.akadns.net
-DOMAIN,p3-buy.itunes-apple.com.akadns.net
-DOMAIN,p3-buy.itunes.apple.com
+DOMAIN-WILDCARD,p*-buy.itunes.apple.com
+DOMAIN-WILDCARD,p*-buy.itunes-apple.com.akadns.net
+DOMAIN,auth.itunes.apple.com
+DOMAIN,play.itunes.apple.com
+DOMAIN,amp-account.itunes.apple.com
