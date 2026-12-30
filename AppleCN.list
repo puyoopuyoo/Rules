@@ -48,6 +48,10 @@ DOMAIN,appleintelligencefeedback.care.apple.com
 DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
 
 # > 域名后缀（用于通配匹配）
+DOMAIN-SUFFIX,kunluncan.com
+DOMAIN-SUFFIX,qtlcdn.com
+DOMAIN,odr.itunes.apple.com
+DOMAIN,mzstorekit.itunes.apple.com
 DOMAIN-SUFFIX,ocsp.apple.com
 DOMAIN-SUFFIX,aapl-edge0.qtlcdn.com
 DOMAIN-SUFFIX,apple.com.akadns.net
