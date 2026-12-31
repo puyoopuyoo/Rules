@@ -40,3 +40,14 @@ DOMAIN-WILDCARD,p*-buy.itunes-apple.com.akadns.net
 DOMAIN,auth.itunes.apple.com
 DOMAIN,play.itunes.apple.com
 DOMAIN,amp-account.itunes.apple.com
+
+# Store / Music auxiliary endpoints unified with Apple policy group (no sandbox domains)
+DOMAIN,inappcheck.itunes.apple.com
+DOMAIN,entitlements.itunes.apple.com
+DOMAIN,musicstatus.itunes.apple.com
+DOMAIN,pd.itunes.apple.com
+DOMAIN,ts.itunes.apple.com
+DOMAIN,sync.itunes.apple.com
+DOMAIN,sf-api-token-service.itunes.apple.com
+DOMAIN,silverbullet-external.itunes.apple.com
+DOMAIN,amp-api-edge.music.apple.com
