@@ -51,3 +51,13 @@ DOMAIN,sync.itunes.apple.com
 DOMAIN,sf-api-token-service.itunes.apple.com
 DOMAIN,silverbullet-external.itunes.apple.com
 DOMAIN,amp-api-edge.music.apple.com
+
+# Apple ID auth / Private Relay / aligned Store endpoints (moved off Ali DoH to avoid split DNS/route)
+DOMAIN,appleid.apple.com
+DOMAIN,idmsa.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,amp-api-edge.apps.apple.com
+DOMAIN,amp-api.apps.apple.com
+DOMAIN,amp-api-search-edge.apps.apple.com
+DOMAIN,speedysub.itunes.apple.com
+DOMAIN,init.itunes.apple.com
