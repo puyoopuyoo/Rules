@@ -1,6 +1,6 @@
 # Merged Apple Direct Rules for Loon (iOS / Apple TV)
 # Combines App Store download/CDN direct rules + Apple CN base services (no broad conflicting suffixes)
-# Updated: 2026-12-30
+# Updated: 2026-12-31
 
 DOMAIN-SUFFIX,kunluncan.com
 DOMAIN-SUFFIX,qtlcdn.com
@@ -191,3 +191,35 @@ DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,cdn-apple.com
+
+# AppleSystem (OS / APNs / Time / Captive / Location / Device Mgmt / Auth)
+# Note: If US App Store login/purchase hits risk control, check gsa/gsas/gsa-gpk.apple.com first.
+DOMAIN,captive.apple.com
+DOMAIN,time.apple.com
+DOMAIN,time-ios.apple.com
+DOMAIN,time-macos.apple.com
+DOMAIN-SUFFIX,push.apple.com
+DOMAIN-SUFFIX,ess.apple.com
+DOMAIN,gsa.apple.com
+DOMAIN,gsas.apple.com
+DOMAIN,gsa-gpk.apple.com
+DOMAIN,gdmf.apple.com
+DOMAIN,gdmf-ados.apple.com
+DOMAIN,tdms.apple.com
+DOMAIN,wps.apple.com
+DOMAIN,humb.apple.com
+DOMAIN,lcdn-locator.apple.com
+DOMAIN,gsp-ssl.ls.apple.com
+DOMAIN,gsp9-ssl.apple.com
+DOMAIN,gsp64-ssl.ls.apple.com
+DOMAIN,gspe79-ssl.ls.apple.com
+DOMAIN,configuration.ls.apple.com
+
+# Apple CN CDN CNAME targets & confirmed CN direct endpoints
+DOMAIN-SUFFIX,alikunlun.com
+DOMAIN-SUFFIX,kunlunca.com
+DOMAIN-SUFFIX,cdngslb.com
+DOMAIN-SUFFIX,cloudcsp.com
+DOMAIN,apps-mzstatic-cdn.itunes-apple.com.akadns.net
+DOMAIN,amd-infra.itunes.apple.com
+DOMAIN,radio.itunes.apple.com
